@@ -11,6 +11,6 @@
   "license": "ISC",
   "dependencies": {
     "scrollreveal": "^4.0.9",
-    "swiper": "^11.1.5"
+    "swiper": "^12.1.2"
   }
 }
